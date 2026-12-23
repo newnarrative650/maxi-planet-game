@@ -189,7 +189,7 @@
   // Единый промокод для всех и ссылка кнопки «Подробнее о книге» (карточка книги в каталоге maxi-retail.ru).
   // Где стоит планета на экране результата: центр по x и y, масштаб не меньше min (чтобы картинка закрывала экран)
   const ART_SLOT = { cx: 195, cy: 340, scale: 0.66, w: 1024, h: 1536 };
-  const PROMO = { code: 'ПЛАНЕТАЕДА' };
+  const PROMO = { code: 'ЕДАГОТОВА2027' };
   PROMO.url = 'https://maxi-retail.ru/mp?spec_offer=OFFLINE_PROMOCODES&promo_code=' + encodeURIComponent(PROMO.code);   // диплинк кнопки «Активировать»
   const LINKS = { book: 'https://maxi-retail.ru/catalog/3042' };
 
